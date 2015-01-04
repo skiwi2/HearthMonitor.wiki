@@ -1,6 +1,7 @@
 Version | Description of change | Author | Date
 --- | --- | --- | ---
 0.1 | Initial version | [skiwi2](https://github.com/skiwi2) | 04 January 2015
+0.2 | Added requirements to the graph shown in the android app | [skiwi2](https://github.com/skiwi2) | 04 January 2015
 
 In this document the User Requirements will be outlined, we will be using the MoSCoW representation, which has the following priority levels:
 - **M**ust have
@@ -40,6 +41,8 @@ UCR3.8 | The game overview screen shows the life points of both players | Must h
 UCR3.9 | The game overview screen shows if the player can do lethal damage that turn | Should have
 UCR3.10 | The game end overview screen shows a graph with data of the game | Should have
 UCR3.11 | The game overview screen has an option to show a graph with data of the game | Could have
+UCR3.12 | The graph with data of the game has an option to show data for both players | Should have
+UCR3.13 | The graph with data of the game has an option to show the following properties: Life points, Cards drawn, Cards in hand, Minions on field, Minions played, Spells played | Should have
 
 ## The HearthMonitor tool
 
