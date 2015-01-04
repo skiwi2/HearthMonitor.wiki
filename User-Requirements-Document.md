@@ -25,7 +25,7 @@ Identifier | Description | Priority
 UCR2.1 | The log reader can read individual entries from a HearthStone log file and store them in an entry defined by the log API | Must have
 UCR2.2 | The log reader can read new entries from a HearthStone log file while the HearthStone application is writing into it | Must have
 
-# The Android app
+## The Android app
 
 Identifier | Description | Priority
 --- | --- | ---
@@ -41,7 +41,7 @@ UCR3.9 | The game overview screen shows if the player can do lethal damage that 
 UCR3.10 | The game end overview screen shows a graph with data of the game | Should have
 UCR3.11 | The game overview screen has an option to show a graph with data of the game | Could have
 
-# The HearthMonitor tool
+## The HearthMonitor tool
 
 Identifier | Description | Priority
 --- | --- | ---
