@@ -1,3 +1,6 @@
+testing edit permissions
+
+
 Version | Description of change | Author | Date
 --- | --- | --- | ---
 0.1 | Initial version | [skiwi2](https://github.com/skiwi2) | 04 January 2015
