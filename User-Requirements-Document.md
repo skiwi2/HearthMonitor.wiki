@@ -1,7 +1,7 @@
 Version | Description of change | Author | Date
 --- | --- | --- | ---
 0.1 | Initial version | [skiwi2](https://github.com/skiwi2) | 04 January 2015
-0.2 | Added requirements to the graph shown in the android app | [skiwi2](https://github.com/skiwi2) | 04 January 2015
+0.2 | Added requirements to the graph shown in the Android app | [skiwi2](https://github.com/skiwi2) | 04 January 2015
 
 In this document the User Requirements will be outlined, we will be using the MoSCoW representation, which has the following priority levels:
 - **M**ust have
