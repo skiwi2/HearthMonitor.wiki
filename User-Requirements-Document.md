@@ -2,6 +2,7 @@ Version | Description of change | Author | Date
 --- | --- | --- | ---
 0.1 | Initial version | [skiwi2](https://github.com/skiwi2) | 04 January 2015
 0.2 | Added requirements to the graph shown in the Android app | [skiwi2](https://github.com/skiwi2) | 04 January 2015
+0.3 | Rewrote UCR4.7 to indicate that HearthMonitor should not hook into the HearthStone process | [skiwi2](https://github.com/skiwi2) | 05 January 2015
 
 In this document the User Requirements will be outlined, we will be using the MoSCoW representation, which has the following priority levels:
 - **M**ust have
@@ -54,4 +55,4 @@ UCR4.3 | HearthMonitor can show help information on how to enable HearthStone to
 UCR4.4 | HearthMonitor can read the live log file | Must have
 UCR4.5 | HearthMonitor can read a saved log file | Should have
 UCR4.6 | HearthMonitor communicates with the Android app and sends live log entries from the log API, in serialized format | Must have
-UCR4.7 | HearthMonitor shall not directly hook in the HearthStone process in any way | Won't have
+UCR4.7 | HearthMonitor can directly hook in the HearthStone process | Won't have
